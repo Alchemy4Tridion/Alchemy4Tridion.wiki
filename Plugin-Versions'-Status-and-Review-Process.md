@@ -8,7 +8,7 @@ Also note that after Private Alpha testing has completed, all plugins in the rep
 ## Version Status ##
 
 ### Development ###
-When a plugin version is first created, it is considered to be in the "**Develdopment Status**".  Versions that are in this status are not available for install through the WebStore unless you have access as a developer to that plugin (TODO: Allow ability to add non-developers to install a plugin in this version).  Any updates to the plugin, either through the WebStore or the Visual Studio build tool, will update a version that is in development status.
+When a plugin version is first created, it is considered to be in the "**Development Status**".  Versions that are in this status are not available for install through the WebStore unless you have access as a developer to that plugin (TODO: Allow ability to add non-developers to install a plugin in this version).  Any updates to the plugin, either through the WebStore or the Visual Studio build tool, will update a version that is in development status.
 
 Once the version is satisfactory to the plugin author, the version may be submitted for review.
 
