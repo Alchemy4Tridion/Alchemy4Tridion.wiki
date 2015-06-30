@@ -7,7 +7,7 @@
 1. Run the MSI on your Tridion server(s).  Note that when prompted for a Window's admin credentials, this is completely OPTIONAL.  The core functionality of Alchemy does not require this.  You'll get an error message saying that impersonation is required if using any advanced feature or plugin that requires administrator privileges (as of 0.4.2 release only the Servicer Plugin uses impersonation).
 1. Open the Content Management Explorer in your browser. Verify that there is now an Alchemy entry in the slideout left navigation. Or try going visting http://localhost/SDL/#app=wcm&entry=alchemy. If you are pre-SP1, it will be an item in the Option Panels.
 
-## Create the hello world alchemy plugin
+## Create the "Hello World" Alchemy plugin
 
 The following steps use the HelloWorld Nuget package, which will add the necessary files to your project for a working Hello World type of plugin.  This project can be used as a reference point or for you to extend.  If extending, ensure that you change the Service name (in your API Controller), command names, and give your plugin a valid unique name of its very own.  You can also view the source of the HelloWorld plugin at https://github.com/Alchemy4Tridion/Alchemy4Tridion.Plugins.Sample.HelloWorld.
 
