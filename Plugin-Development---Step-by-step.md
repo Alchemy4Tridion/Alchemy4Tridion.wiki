@@ -1,4 +1,4 @@
-#  A step by step guide to getting your first Alchemy plugin working
+#  A step by step guide to creating your first Alchemy plugin
 
 ## Installing the server application
 
