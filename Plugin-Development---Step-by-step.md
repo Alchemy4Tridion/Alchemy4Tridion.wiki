@@ -5,7 +5,7 @@
 1. Go to http://www.alchemywebstore.com/ and (register and) log in. 
 1. Look in the Help menu for the download link, and download the MSI. (Installer download requires you to be logged in.)
 1. Run the MSI on your Tridion server(s).  Note that when prompted for a Window's admin credentials, this is completely OPTIONAL.  The core functionality of Alchemy does not require this.  You'll get an error message saying that impersonation is required if using any advanced feature or plugin that requires administrator privileges (as of 0.4.2 release only the Servicer Plugin uses impersonation).
-1. Open the Content Management Explorer in your browser. Verify that there is now an Alchemy entry in that big flyout menu on the left  You know.. under the hamburger. Or just try going somewhere like http://localhost/SDL/#app=wcm&entry=alchemy.  If you are pre-SP1, it will be an item in the Option Panels.
+1. Open the Content Management Explorer in your browser. Verify that there is now an Alchemy entry in the slideout left navigation. Or try going visting http://localhost/SDL/#app=wcm&entry=alchemy. If you are pre-SP1, it will be an item in the Option Panels.
 
 ## Create the hello world alchemy plugin
 
