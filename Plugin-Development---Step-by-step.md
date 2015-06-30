@@ -9,7 +9,7 @@
 
 ## Create the hello world alchemy plugin
 
-The following steps uses the HelloWorld Nuget package, which will all the files necessary in your project for a working Hello World type of plugin.  This project can be used as a reference point or for you to extend.  If extending, ensure that you change the Service name (in your API Controller), command names, and give your plugin a valid unique name of its very own.  You can also view the source of the HelloWorld plugin at https://github.com/Alchemy4Tridion/Alchemy4Tridion.Plugins.Sample.HelloWorld.
+The following steps use the HelloWorld Nuget package, which will add the necessary files to your project for a working Hello World type of plugin.  This project can be used as a reference point or for you to extend.  If extending, ensure that you change the Service name (in your API Controller), command names, and give your plugin a valid unique name of its very own.  You can also view the source of the HelloWorld plugin at https://github.com/Alchemy4Tridion/Alchemy4Tridion.Plugins.Sample.HelloWorld.
 
 1. Create a new Class Library project in Visual Studio.  Note that the HelloWorld nuget package will install content files using your project's namespace.
 
